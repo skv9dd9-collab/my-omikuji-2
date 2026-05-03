@@ -1,0 +1,37 @@
+body {
+  background-image: url(img/jinja.jpg);
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+#display {
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+#item-display,
+#item-color,
+#count-display {
+  color: #fff;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px black;
+}
+
+span {
+  pointer-events: none; /* マウスでキラキラを触れないようにする */
+  animation: kira 1s linear forwards; /* 1秒かけてアニメーションさせる */
+}
+
+@keyframes kira {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-50px);
+    opacity: 0;
+  } /* 上に動きながら消える */
+}
